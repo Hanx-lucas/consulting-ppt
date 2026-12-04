@@ -1,0 +1,5 @@
+interface:
+  display_name: "咨询风 PPT 制作"
+  short_description: "从用户材料编制逐页大纲，按题材生成四版封面并制作可编辑演示文稿"
+  brand_color: "#10365A"
+  default_prompt: "用 $consulting-ppt 根据项目材料和汇报需求编制逐页大纲，然后直接完成可编辑的咨询风 PPTX 和 PDF。"

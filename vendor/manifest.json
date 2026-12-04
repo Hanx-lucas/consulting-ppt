@@ -1,0 +1,186 @@
+{
+  "format": 2,
+  "skills": [
+    {
+      "id": "huashu-design",
+      "upstream": "https://github.com/alchaincyf/huashu-design",
+      "version": "3.5.0",
+      "license": "MIT",
+      "author": "花叔 · 花生（alchaincyf）",
+      "sha256": "de72895d85c49e79b6c60eead09cd565292595ae4ba22351fbe3dc6f68f3e207",
+      "entry_sha256": "b7cbdeccff28c339673457bcab7cc5a8961b45cef65f1dda32e3f8b27b370bde",
+      "files": 123,
+      "bytes": 605277,
+      "parts": [
+        {
+          "file": "huashu-design.zip",
+          "bytes": 605277,
+          "sha256": "de72895d85c49e79b6c60eead09cd565292595ae4ba22351fbe3dc6f68f3e207"
+        }
+      ]
+    },
+    {
+      "id": "cyber-ppt",
+      "upstream": "https://github.com/chenmisss/cyberppt",
+      "version": "c5fac1420bbe66b71af48d5257c54bbc2e52473a",
+      "license": "MIT",
+      "author": "CyberPPT contributors",
+      "project": "https://github.com/crazyykhllc-bit/CyberPPT",
+      "sha256": "e8be278f381c983d1958199bb5441b7307e8341119e1974479e3ffb05f78aeb3",
+      "entry_sha256": "502642ffabde793ca90aab64c17c8c0ba2c8e8a04d8c31a08a921cd445a09775",
+      "files": 32,
+      "bytes": 140974,
+      "parts": [
+        {
+          "file": "cyber-ppt.zip",
+          "bytes": 140974,
+          "sha256": "e8be278f381c983d1958199bb5441b7307e8341119e1974479e3ffb05f78aeb3"
+        }
+      ]
+    },
+    {
+      "id": "ppt-master",
+      "upstream": "https://github.com/hugohe3/ppt-master",
+      "version": "d8f704bc8c1552d53a8769b55d1eecd22c782042",
+      "license": "MIT；图标、音频等保留各自声明",
+      "author": "Hugo He（hugohe3）",
+      "sha256": "94b879372235adade25615c9a46c990c0ccfdb70987a02b0d51aa711a1a6cc28",
+      "entry_sha256": "db0a55267bc81e4f31e50fa41ca0b9a8f4b76ad1234ed55ac4790f131ece83b3",
+      "files": 9370,
+      "bytes": 16757758,
+      "parts": [
+        {
+          "file": "ppt-master.zip.001",
+          "bytes": 8388608,
+          "sha256": "f87aed40200871be385f5c9ab4ed964d7a43e0dacdd0f5ebd9e9d40d6b8b0c37"
+        },
+        {
+          "file": "ppt-master.zip.002",
+          "bytes": 8369150,
+          "sha256": "21d07477d07a6da35174abd03c65ecabaab542e5221d286c7c7bd59459229207"
+        }
+      ]
+    },
+    {
+      "id": "guizang-ppt-skill",
+      "upstream": "https://github.com/op7418/guizang-ppt-skill",
+      "version": "93d21bf4a73a851907a6eb00acbf30618236667a",
+      "license": "AGPL-3.0",
+      "author": "归藏（op7418）",
+      "sha256": "6d41f055f5b9e96fa7b649efbe1bda175270f2c1cfc768ddef97ce42de8c97dc",
+      "entry_sha256": "1c2c70d153c401be00ef4a1cd1b1cea31169c943450c4ba0e1ac504041c7f9bd",
+      "files": 27,
+      "bytes": 264916,
+      "parts": [
+        {
+          "file": "guizang-ppt-skill.zip",
+          "bytes": 264916,
+          "sha256": "6d41f055f5b9e96fa7b649efbe1bda175270f2c1cfc768ddef97ce42de8c97dc"
+        }
+      ]
+    },
+    {
+      "id": "frontend-slides",
+      "upstream": "https://github.com/zarazhangrui/frontend-slides",
+      "version": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "license": "MIT",
+      "author": "Zara Zhang",
+      "sha256": "b1aef1853bf8da9cf8af70c5263793a1e9467720671f88b3fe4125f9d6248147",
+      "entry_sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5",
+      "files": 163,
+      "bytes": 1225174,
+      "parts": [
+        {
+          "file": "frontend-slides.zip",
+          "bytes": 1225174,
+          "sha256": "b1aef1853bf8da9cf8af70c5263793a1e9467720671f88b3fe4125f9d6248147"
+        }
+      ]
+    },
+    {
+      "id": "anti-defensive-writing",
+      "upstream": "https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill",
+      "version": "82d31402caa0db1790026824399044538483171b",
+      "license": "MIT",
+      "author": "Adkid-Zephyr",
+      "sha256": "bb167f40e1a492e58e9ac169b54fcf571642cf77ae5e7417ece0d984631816b8",
+      "entry_sha256": "6f072e66f6adf813bc1b4291754f2bc07ed4e65a398359844e97bfa215a1c28e",
+      "files": 2,
+      "bytes": 3728,
+      "parts": [
+        {
+          "file": "anti-defensive-writing.zip",
+          "bytes": 3728,
+          "sha256": "bb167f40e1a492e58e9ac169b54fcf571642cf77ae5e7417ece0d984631816b8"
+        }
+      ]
+    },
+    {
+      "id": "academic-writing-skills-zh-cn",
+      "upstream": "https://github.com/WenyuChiou/academic-writing-skills",
+      "version": "ec6bacb2e7ac199f0e9d207fa21e96be940ce48c",
+      "license": "MIT",
+      "author": "Wenyu Chiou",
+      "sha256": "34d5b7adba0098e852daa9b9110c22449d48e4fa23f32c8142d8dcf7ed6944ec",
+      "entry_sha256": "1ec380aa27e97946fb0e34a5eaffd316c3da27f5f98303d17ec4dd38bde1d2e0",
+      "files": 43,
+      "bytes": 426809,
+      "parts": [
+        {
+          "file": "academic-writing-skills-zh-cn.zip",
+          "bytes": 426809,
+          "sha256": "34d5b7adba0098e852daa9b9110c22449d48e4fa23f32c8142d8dcf7ed6944ec"
+        }
+      ]
+    },
+    {
+      "id": "academic-humanizer-bilingual",
+      "upstream": "https://github.com/junbolian/academic-humanizer",
+      "version": "62b0a02627e063015466c70f0a4dd4929a9f7f5b",
+      "license": "MIT；含原作者保留的额外归属",
+      "author": "Junbo Lian",
+      "sha256": "ec146ad6ad120165a81ed51e4d4027fb002997746cef10b01e53da90baf2e81b",
+      "entry_sha256": "b6d4b53336dff196938a24f98cf3d4fee31053e0096fb9c1541181c5cf7bf3d0",
+      "files": 8,
+      "bytes": 63545,
+      "parts": [
+        {
+          "file": "academic-humanizer-bilingual.zip",
+          "bytes": 63545,
+          "sha256": "ec146ad6ad120165a81ed51e4d4027fb002997746cef10b01e53da90baf2e81b"
+        }
+      ]
+    },
+    {
+      "id": "imagegen",
+      "upstream": "https://github.com/openai/skills",
+      "version": "Codex 自带技能快照（以 SHA-256 锁定）",
+      "license": "Apache-2.0；不包含模型或访问权",
+      "author": "OpenAI",
+      "sha256": "7c5e48dd3777a3061ab279355c49974012db16b1fefc1e3746ab9282651ee595",
+      "entry_sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "files": 12,
+      "bytes": 43946,
+      "parts": [
+        {
+          "file": "imagegen.zip",
+          "bytes": 43946,
+          "sha256": "7c5e48dd3777a3061ab279355c49974012db16b1fefc1e3746ab9282651ee595"
+        }
+      ]
+    }
+  ],
+  "external": [
+    {
+      "id": "dashi-ppt",
+      "upstream": "https://github.com/chuspeeism/dashi-ppt-skill",
+      "version": "d2b75389ca056a3a8fb5b997b79a098acce0c189",
+      "license": "AGPL-3.0；内置导出引擎有独立专有许可",
+      "author": "chuspeeism",
+      "install": "npx dashi-ppt-skill@latest",
+      "source_path": "skills/dashi-ppt",
+      "reason": "含专有导出引擎及另有分发限制的 Unicorn Studio SDK；仅从作者官方来源安装。",
+      "entry_sha256": "d4a3e924b643abeab591c3b8875e3bb4c0289e7d2fb65ac8dd710b3c559e43d3"
+    }
+  ]
+}

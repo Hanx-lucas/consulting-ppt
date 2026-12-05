@@ -1,7 +1,9 @@
 # 咨询风 PPT 制作 · Consulting PPT
+基于目前开源 PPT Skill 繁杂、难以挑选的现状，本skill集成了多款 GitHub 开源 PPT skill（已标注原作者），并完成统筹规划与分工，同时使用 anti-defensive-writing-Skill 进行语言润色与去AI化，并提供图片视觉范例供Agent参考，目前已可以指导 Agent 稳定输出固定风格的咨询、商赛风PPT。
 
-基于案例材料、用户需求，从材料生成逐页大纲，制作可编辑 PowerPoint 并导出同版 PDF。适合案例分析、行业研究、商业分析、研究计划或课堂汇报。
-本skill集成了多款 GitHub 开源 PPT skill，并完成统筹规划与分工，也提供了视觉范例供Agent参考。
+结合案例材料、用户需求，从材料生成逐页大纲，制作可编辑 PowerPoint 并导出同版 PDF。适合案例分析、行业研究、商业分析、研究计划或课堂汇报。
+
+
 ## 视觉范例
 
 ### 封面

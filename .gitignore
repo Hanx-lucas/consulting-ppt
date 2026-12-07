@@ -2,3 +2,7 @@
 __pycache__/
 *.py[cod]
 .deps/
+
+# Local reference screenshots are excluded from public distributions.
+assets/private-references/
+视觉配色、排版范例参考/

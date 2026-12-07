@@ -16,14 +16,9 @@
 
 ### 正文范例
 
+默认使用十页**主模板《配色、排版、组件与图标范例》**确定正文视觉。十九页**副模板《凤凰传媒案例（百分比标注版）》**用于查看中文案例中的对照表、百分比标注和图文排布。参见[范例用途](examples/README.md)与[正文选图规范](references/chart-layouts.md)。
 
-| 第 5 页 · 实验证据 | 第 8 页 · 理论整合 |
-|---|---|
-| [![第5页，比较练习与独立考试表现](assets/visuals/body-05.jpg)](assets/visuals/body-05.jpg) | [![第8页，五项理论与阅读行为的对应关系](assets/visuals/body-08.jpg)](assets/visuals/body-08.jpg) |
-| **第 21 页 · 研究框架** | **第 22 页 · 研究设计** |
-| [![第21页，中介作用与待检验假设](assets/visuals/body-21.jpg)](assets/visuals/body-21.jpg) | [![第22页，分组、任务和独立测试安排](assets/visuals/body-22.jpg)](assets/visuals/body-22.jpg) |
-
-[阅读选页说明](examples/README.md)
+本公开安装包不包含两套本地文档。正文可使用项目自有模板或按书面规则绘制。
 
 ## 快速开始
 

@@ -1,6 +1,6 @@
 ---
 name: consulting-ppt
-description: "把用户给的报告、论文、数据表、访谈、素材文件夹或已有大纲制作成可编辑的中文咨询风 PowerPoint 和 PDF。适用于用户要求制作咨询风 PPT、学术或案例汇报、从材料编制逐页大纲、按模板重排、生成四版题材专属封面，或修订现有咨询演示稿。可只交大纲，也可从原始材料直接完成全稿。"
+description: "制作咨询风 PPT、商赛案例分析 PPT、行业研究和学术汇报。把报告、论文、数据表或已有大纲转成逐页结论、证据和图表，交付可编辑 PowerPoint（PPTX）与 PDF。也用于论文答辩大纲、按参考模板重排或制作四版封面。Use for Chinese consulting slides and case competition decks."
 ---
 
 # 咨询风 PPT 制作

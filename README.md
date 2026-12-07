@@ -4,6 +4,8 @@
 结合案例材料、用户需求，从材料生成逐页大纲，制作可编辑 PowerPoint 并导出同版 PDF。适合案例分析、行业研究、商业分析、研究计划或课堂汇报。
 
 
+[看真实成品](#视觉范例) · [安装并试用](#快速开始) · [查看子技能与作者](#各环节使用的技能与作者)
+
 ## 视觉范例
 
 ### 封面
@@ -21,11 +23,15 @@
 | **第 21 页 · 研究框架** | **第 22 页 · 研究设计** |
 | [![第21页，中介作用与待检验假设](assets/visuals/body-21.jpg)](assets/visuals/body-21.jpg) | [![第22页，分组、任务和独立测试安排](assets/visuals/body-22.jpg)](assets/visuals/body-22.jpg) |
 
-[下载四页原稿节选（可编辑 PPTX）](examples/classroom-excerpt.pptx) · [查看同版 PDF](examples/classroom-excerpt.pdf) · [阅读选页说明](examples/README.md)
+[阅读选页说明](examples/README.md)
 
 ## 快速开始
 
-将仓库放入 Codex 的技能目录，下列命令适用于 macOS、Linux 与 Git Bash。
+**第一次使用**，可以直接把下面这句话发给能访问 GitHub 的 Codex：
+
+> 请从 https://github.com/Hanx-lucas/consulting-ppt 安装 consulting-ppt，按 README 解包并检查随附子技能。安装好后告诉我怎么用自己的材料开始。
+
+**手动安装**可用以下命令（macOS、Linux 或 Git Bash）。
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
@@ -47,6 +53,8 @@ python3 scripts/fetch_external.py --only dashi-ppt --check
 打开新会话，在材料目录输入：
 
 > 用 $consulting-ppt，根据这个文件夹的材料做一场 15 分钟的案例汇报。先列逐页大纲，再做可编辑 PPTX 和 PDF。封面给四版，正文用蓝白灰。
+
+只想先看结构，可以说「把这篇论文整理成 10 页答辩 PPT 大纲，每页列出主张、证据和主图，先别出稿」。已有商赛大纲时，可以说「沿用现有页序，按参考模板做案例分析 PPT，保留图表的数据表」。
 
 ## 六步工作流
 
